@@ -1,0 +1,42 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    height: 100vh;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    height: 100%;
+}
+
+.header {
+    background-color: #96E072;
+    padding: 60px;
+
+}
+
+.container {
+    display: flex;
+    flex-grow: 1;
+    
+}
+
+.sidebar {
+    background-color: #3DA35D;
+    flex-basis: 25%;
+}
+
+.main {
+    background-color: #3E9639;
+    flex-grow: 1;
+}
+
+
+.footer {
+    background-color: #96E072;
+    padding: 60px;
+}
